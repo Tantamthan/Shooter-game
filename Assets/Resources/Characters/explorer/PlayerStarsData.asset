@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 134929bda4ff25f4d93028f6eae9143e, type: 3}
+  m_Name: PlayerStarsData
+  m_EditorClassIdentifier: 
+  name: explorer
+  Icon: {fileID: 6576733740991117361, guid: bc1716e0fd7ef884b91e8bc9d4f41031, type: 3}
+  maxHP: 95
+  Armor: 0
+  dodgeChance: 0.2
+  moveSpeed: 6.5
+  leves: 1
+  meleeDamage: 7
+  rangedDamage: 13
+  attackSpeed: 1
+  dameMultiplier: 0
+  criticalChance: 0.1
+  Range: 12
+  lifeSteal: 0
+  healPerHit: 0
+  money: 30

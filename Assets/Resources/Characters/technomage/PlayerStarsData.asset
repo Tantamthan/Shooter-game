@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 134929bda4ff25f4d93028f6eae9143e, type: 3}
+  m_Name: PlayerStarsData
+  m_EditorClassIdentifier: 
+  name: technomage
+  Icon: {fileID: -2501828413784419178, guid: 7b280d950c2b3464fb213428b217a881, type: 3}
+  maxHP: 95
+  Armor: 0
+  dodgeChance: 0.15
+  moveSpeed: 5.5
+  leves: 1
+  meleeDamage: 9
+  rangedDamage: 18
+  attackSpeed: 1.4
+  dameMultiplier: 0.15
+  criticalChance: 0.15
+  Range: 11
+  lifeSteal: 0
+  healPerHit: 0.1
+  money: 20

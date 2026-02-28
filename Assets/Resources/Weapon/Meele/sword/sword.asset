@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2637ba48ce55e7408f8c479b7c6e3a7, type: 3}
+  m_Name: sword
+  m_EditorClassIdentifier: 
+  weaponName: sword
+  level: 1
+  weaponcontroller: {fileID: 6651811440080488285, guid: 3efa177ff039fc845a42be0157bd0e9a, type: 3}
+  damage: 16
+  cooldown: 0.9
+  icon: {fileID: 637149415771533701, guid: ab387c557648e544cac25fa84fcee1b8, type: 3}
+  price: 55
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 0
+  attackRadius: 7.5
+  knockbackForce: 10
+  weaponType: 0

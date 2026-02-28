@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 134929bda4ff25f4d93028f6eae9143e, type: 3}
+  m_Name: PlayerStarsData
+  m_EditorClassIdentifier: 
+  name: vampire
+  Icon: {fileID: 6866320930454022758, guid: 95709719e3a723148ac1d7ee306d2fe6, type: 3}
+  maxHP: 110
+  Armor: 0
+  dodgeChance: 0.25
+  moveSpeed: 5.8
+  leves: 1
+  meleeDamage: 12
+  rangedDamage: 14
+  attackSpeed: 1.2
+  dameMultiplier: 0.15
+  criticalChance: 0.15
+  Range: 8.5
+  lifeSteal: 0.18
+  healPerHit: 0
+  money: 0

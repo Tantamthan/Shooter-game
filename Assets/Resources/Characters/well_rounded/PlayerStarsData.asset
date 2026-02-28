@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 134929bda4ff25f4d93028f6eae9143e, type: 3}
+  m_Name: PlayerStarsData
+  m_EditorClassIdentifier: 
+  name: well_rounded
+  Icon: {fileID: -1461545736275004096, guid: 6104a78c9612773468eeca497e627c31, type: 3}
+  maxHP: 110
+  Armor: 0
+  dodgeChance: 0.1
+  moveSpeed: 5.2
+  leves: 1
+  meleeDamage: 12
+  rangedDamage: 12
+  attackSpeed: 1.1
+  dameMultiplier: 0.08
+  criticalChance: 0.1
+  Range: 8
+  lifeSteal: 0.03
+  healPerHit: 0.2
+  money: 20

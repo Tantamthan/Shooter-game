@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2637ba48ce55e7408f8c479b7c6e3a7, type: 3}
+  m_Name: dagger
+  m_EditorClassIdentifier: 
+  weaponName: dagger
+  level: 1
+  weaponcontroller: {fileID: 7714120017844797065, guid: b505f88fd7f872f42a39bbd488662e35, type: 3}
+  damage: 7
+  cooldown: 0.5
+  icon: {fileID: 6732857766914236346, guid: c559d35674102c94aa669f391b6170a9, type: 3}
+  price: 25
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 0
+  attackRadius: 3
+  knockbackForce: 4
+  weaponType: 0

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2637ba48ce55e7408f8c479b7c6e3a7, type: 3}
+  m_Name: excalibur
+  m_EditorClassIdentifier: 
+  weaponName: excalibur
+  level: 1
+  weaponcontroller: {fileID: 1094161650122849933, guid: fc25253db39bca54591cdaaff709e028, type: 3}
+  damage: 60
+  cooldown: 0.8
+  icon: {fileID: -4072800227956243285, guid: b537c32047648ae4ab757b3aeb4a2de1, type: 3}
+  price: 500
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 0
+  attackRadius: 8
+  knockbackForce: 20
+  weaponType: 0

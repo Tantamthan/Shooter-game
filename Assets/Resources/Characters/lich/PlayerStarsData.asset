@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 134929bda4ff25f4d93028f6eae9143e, type: 3}
+  m_Name: PlayerStarsData
+  m_EditorClassIdentifier: 
+  name: lich
+  Icon: {fileID: -8483038735544418419, guid: 24de274bfdfc2f2418f610a3ca9d7459, type: 3}
+  maxHP: 90
+  Armor: 0
+  dodgeChance: 0.3
+  moveSpeed: 5.5
+  leves: 1
+  meleeDamage: 8
+  rangedDamage: 16
+  attackSpeed: 1.5
+  dameMultiplier: 0.25
+  criticalChance: 0.25
+  Range: 11
+  lifeSteal: 0.12
+  healPerHit: 0
+  money: 0

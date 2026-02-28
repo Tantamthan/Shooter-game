@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2637ba48ce55e7408f8c479b7c6e3a7, type: 3}
+  m_Name: circular_saw
+  m_EditorClassIdentifier: 
+  weaponName: circular_saw
+  level: 1
+  weaponcontroller: {fileID: 3142161633518290801, guid: 425e9322c3e826242ab40eafbbeef2af, type: 3}
+  damage: 4
+  cooldown: 0.3
+  icon: {fileID: -3926052584083377904, guid: 40478722cbb52d34497db4eb87668283, type: 3}
+  price: 120
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 0
+  attackRadius: 4
+  knockbackForce: 2
+  weaponType: 0

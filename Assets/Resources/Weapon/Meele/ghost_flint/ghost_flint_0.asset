@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2637ba48ce55e7408f8c479b7c6e3a7, type: 3}
+  m_Name: ghost_flint_0
+  m_EditorClassIdentifier: 
+  weaponName: ghost_flint
+  level: 1
+  weaponcontroller: {fileID: 6051011189830393224, guid: 5953c72026032b143b4a5858bdbf34a9, type: 3}
+  damage: 18
+  cooldown: 1.5
+  icon: {fileID: 9216539091017387550, guid: 2aefb76a42999af4b89cf6552606735b, type: 3}
+  price: 150
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 0
+  attackRadius: 5
+  knockbackForce: 0
+  weaponType: 0

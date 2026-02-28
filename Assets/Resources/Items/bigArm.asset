@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b628b8d5d3a952e4190fe2dee41c7707, type: 3}
+  m_Name: bigArm
+  m_EditorClassIdentifier: 
+  itemName: 
+  icon: {fileID: -2050728041649475794, guid: a79ed1c0b2add0d49b40091af646d33f, type: 3}
+  price: 10
+  description: "+12 dame g\u1EA7n"
+  maxHP: 0
+  armor: 0
+  dodgeChance: 0
+  moveSpeed: 0
+  meleeDamage: 12
+  rangedDamage: 0
+  attackSpeed: 0
+  dameMultiplier: 0
+  criticalChance: 0
+  Range: 0
+  lifeSteal: 0
+  healPerHit: 0
